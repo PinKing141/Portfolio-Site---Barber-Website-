@@ -145,8 +145,6 @@ a { color: var(--gold); }
   margin-right: auto;
 }
 
-.logo-mark { width: 26px; height: 26px; color: var(--gold); flex-shrink: 0; }
-
 .logo-text {
   font-family: var(--font-display);
   font-weight: 700;
