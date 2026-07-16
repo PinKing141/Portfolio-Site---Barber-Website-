@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="680" viewBox="0 0 560 680" role="img" aria-label="Barber portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#332f27"/>
+      <stop offset="1" stop-color="#181714"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="680" fill="url(#bg)"/>
+  <!-- abstract portrait silhouette -->
+  <circle cx="280" cy="250" r="86" fill="#c9a15a" opacity="0.16"/>
+  <path d="M130 560c0-92 67-152 150-152s150 60 150 152v40H130z" fill="#c9a15a" opacity="0.12"/>
+  <circle cx="280" cy="250" r="86" fill="none" stroke="#c9a15a" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M130 560c0-92 67-152 150-152s150 60 150 152v40H130z" fill="none" stroke="#c9a15a" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="48" y="620" font-family="Sora, system-ui, sans-serif" font-size="30" font-weight="700" fill="#f0e9dc">Your Barber</text>
+  <text x="48" y="652" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#8d8676">Placeholder — replace with a portrait photo</text>
+</svg>

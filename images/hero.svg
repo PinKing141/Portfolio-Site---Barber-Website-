@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Hero placeholder — barbershop interior">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2822"/>
+      <stop offset="0.5" stop-color="#1c1a17"/>
+      <stop offset="1" stop-color="#121110"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a15a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c9a15a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#c9a15a" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#c9a15a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- suggestion of a mirror and chair, abstracted -->
+  <rect x="1020" y="140" width="340" height="470" rx="12" fill="none" stroke="#c9a15a" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="1050" y="170" width="280" height="410" rx="8" fill="#c9a15a" opacity="0.05"/>
+  <rect x="1105" y="640" width="170" height="16" rx="8" fill="#c9a15a" opacity="0.18"/>
+  <rect x="1180" y="656" width="20" height="90" fill="#c9a15a" opacity="0.14"/>
+  <rect x="1130" y="746" width="120" height="12" rx="6" fill="#c9a15a" opacity="0.14"/>
+  <!-- light beams -->
+  <rect x="240" y="0" width="14" height="520" fill="url(#beam)"/>
+  <rect x="300" y="0" width="8" height="420" fill="url(#beam)" opacity="0.7"/>
+  <rect x="620" y="0" width="10" height="360" fill="url(#beam)" opacity="0.5"/>
+  <text x="60" y="856" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#6f6a60">Hero placeholder — replace with a photograph of a fresh haircut</text>
+</svg>
